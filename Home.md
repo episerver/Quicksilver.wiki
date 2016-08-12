@@ -12,7 +12,7 @@ Quicksilver 1.4.0 released 2016-08-12
 This release adds support for split shipments and a number of bugfixes. See readme.md for more details.
 
 ---
-Quicksilver 2.0
+Quicksilver 2.0 released soon(-ish)
 
 This release will make use of the new promotion system and abstractions. A *lot* of things have changed to improve performance, re-usability and (primarily) clarity of the code.
 
